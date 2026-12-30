@@ -19,6 +19,10 @@ managed with Riverpod and routing with go_router, in a feature-based layout.
 - **Feature-based structure.** Shared services under `lib/core`, screens and
   widgets under `lib/features`.
 
+## Before you connect a Drive
+
+This is a Drive-backed editor, not an encrypted local notebook. The [Drive service](lib/core/drive/services/drive_service.dart) handles the app folder; the [note service](lib/core/notes/services/note_service.dart) reads and writes the notes. Use a disposable note when checking sign-in and saving. Do not rely on an offline edit until you can open the saved file in Drive.
+
 ## Run it
 
 ### Prerequisites
